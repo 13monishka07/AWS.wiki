@@ -21,3 +21,16 @@ Redshift changes the game by offering a fully managed cloud-based data warehouse
 **Performance:** use MPP(Massively parallel processing) for fast execution.
 
 **Integration:** connect with AWS services like S3,glue and Quicksight.
+
+
+***
+
+## Pricing model of Redshift:
+
+**On Demand:** Flexible pay-per-hour, pricing suitable for short-term use.
+
+**Reserved Instances:** long term commitment with significant cost saving for consistent workloads. if you are sure you are going to use redshift for the next few years. you can reserve your instance for one year or 3 year and you will get heavy discount.
+
+**Redshift Serverless:** its automatically scales up with the usage ideal for variable workloads and without any cluster management.
+
+***
